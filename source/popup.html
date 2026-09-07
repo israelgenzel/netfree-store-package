@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <title>חיפוש לקוח</title>
+  <style>
+    body{width:360px;margin:0;padding:0;background:#fff}
+    .panel{border:0;border-radius:0;box-shadow:none;width:100%}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="panel">
+      <div class="hd"><img class="logo" src="icon.svg" alt="">חיפוש לקוח<span class="ver">v1.7</span></div>
+      <div class="bd">
+        <div class="tabs">
+          <button class="t-phone" aria-selected="true">טלפון</button>
+          <button class="t-device" aria-selected="false">מזהה מכשיר</button>
+        </div>
+        <div class="row">
+          <input class="q" type="text" autofocus />
+          <button class="go">חפש</button>
+        </div>
+        <div class="hint"></div>
+        <button class="selftest">בדיקה עצמית</button>
+        <div class="detected"></div>
+        <div class="out"></div>
+      </div>
+    </div>
+  </div>
+  <script src="lib/phone.js"></script>
+  <script src="lib/hadran.js"></script>
+  <script src="lib/net.js"></script>
+  <script src="lib/scan.js"></script>
+  <script src="lib/ui.js"></script>
+  <script src="lib/flow.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

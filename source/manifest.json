@@ -1,0 +1,65 @@
+{
+  "manifest_version": 3,
+  "name": "חיפוש לקוח – נטפרי + הדרן",
+  "version": "1.7.0",
+  "description": "טלפון בכל פורמט או מזהה מכשיר מהפורטל, ומקבלים מי רשום בנטפרי עם הטלפון הנקי והסיסמה. קריאה בלבד – לא משנה כלום באף אתר.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://netfree.link/*",
+    "https://admin-prod.koshersvr.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "חיפוש לקוח",
+    "default_icon": {
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://netfree.link/*",
+        "https://admin-prod.koshersvr.com/*"
+      ],
+      "js": [
+        "lib/phone.js",
+        "lib/hadran.js",
+        "lib/net.js",
+        "lib/ui.js",
+        "lib/flow.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "commands": {
+    "toggle-panel": {
+      "suggested_key": {
+        "default": "Alt+Shift+P"
+      },
+      "description": "פתח/סגור את חלונית החיפוש"
+    }
+  },
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "icon.svg"
+      ],
+      "matches": [
+        "https://netfree.link/*",
+        "https://admin-prod.koshersvr.com/*"
+      ]
+    }
+  ]
+}

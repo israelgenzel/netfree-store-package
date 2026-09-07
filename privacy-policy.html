@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>מדיניות פרטיות – חיפוש לקוח (נטפרי + הדרן)</title>
+<style>
+  :root{--ink:#12203a;--muted:#44546e;--line:#dfe6f2;--bg:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;background:#f4f7fb;color:var(--ink);
+       font:16px/1.75 system-ui,"Segoe UI",Arial,sans-serif}
+  main{max-width:760px;margin:0 auto;padding:40px 20px 80px}
+  .card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:28px 30px}
+  h1{font-size:26px;margin:0 0 6px}
+  .sub{color:var(--muted);font-size:14px;margin-bottom:26px}
+  h2{font-size:18px;margin:30px 0 8px;padding-top:18px;border-top:1px solid var(--line)}
+  h2:first-of-type{border-top:0;padding-top:0}
+  ul{padding-inline-start:22px;margin:8px 0}
+  li{margin:5px 0}
+  code{background:#eef2f8;border-radius:4px;padding:1px 5px;font-size:14px;direction:ltr;display:inline-block}
+  .key{background:#f2f8f2;border:1px solid #bfe0c2;border-radius:10px;padding:14px 16px;margin:18px 0}
+  table{border-collapse:collapse;width:100%;margin:10px 0;font-size:15px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:right;vertical-align:top}
+  th{background:#eef2f8;font-weight:600}
+  footer{color:var(--muted);font-size:13px;margin-top:28px}
+  @media (prefers-color-scheme: dark){
+    :root{--ink:#e8edf5;--muted:#9fb0c8;--line:#2b3a52;--bg:#151c28}
+    body{background:#0e131c}
+    code{background:#1e2836}
+    th{background:#1b2534}
+    .key{background:#15251a;border-color:#2f5637}
+  }
+</style>
+</head>
+<body>
+<main>
+<div class="card">
+
+<h1>מדיניות פרטיות</h1>
+<div class="sub">תוסף כרום: חיפוש לקוח – נטפרי + הדרן · עודכן ב‑7 בספטמבר 2026</div>
+
+<div class="key">
+<strong>בקצרה:</strong> התוסף הוא כלי פנימי לצוות התמיכה. הוא לא אוסף מידע, לא שומר מידע,
+ולא שולח מידע לשום שרת מלבד המערכות שאתם כבר מחוברים אליהן. אין לו שרת משלו.
+</div>
+
+<h2>מי אנחנו</h2>
+<p>התוסף פותח לשימוש פנימי של צוות התמיכה של הדרן / לומדעת טכנולוגיות. הוא מופץ
+כתוסף <em>לא רשום</em> (Unlisted) ומיועד לעובדים בלבד.</p>
+
+<h2>איזה מידע התוסף ניגש אליו</h2>
+<table>
+  <tr><th>מקור</th><th>מה נקרא</th><th>מתי</th></tr>
+  <tr>
+    <td><code>netfree.link</code></td>
+    <td>תוצאות חיפוש משתמשי VPN: שם משתמש, סיסמה, שם, סוג, סטטוס</td>
+    <td>כשאתה מבצע חיפוש בתוסף</td>
+  </tr>
+  <tr>
+    <td><code>admin-prod.koshersvr.com</code></td>
+    <td>דף המכשירים ודף הלקוח: שם, עיר, דגם, ומספרי הטלפון של הלקוח</td>
+    <td>כשאתה מחפש לפי מזהה מכשיר</td>
+  </tr>
+  <tr>
+    <td>הדף הפעיל (למשל גלסיקס)</td>
+    <td>הטקסט הגלוי בדף, לצורך איתור מזהה מכשיר או מספר טלפון</td>
+    <td>רק ברגע שאתה לוחץ על סמל התוסף</td>
+  </tr>
+</table>
+
+<h2>מה התוסף עושה עם המידע</h2>
+<ul>
+  <li>מציג אותו לך בחלון התוסף, ותו לא.</li>
+  <li><strong>לא שומר</strong> אותו – לא ב‑<code>localStorage</code>, לא ב‑<code>chrome.storage</code>,
+      ולא בשום קובץ. סגירת החלון מוחקת הכל.</li>
+  <li><strong>לא שולח</strong> אותו לשום צד שלישי, לשום שרת אנליטיקה, ולשום שרת של המפתח.
+      לתוסף אין שרת.</li>
+  <li>הבקשות היחידות שהוא שולח הן אל שתי המערכות עצמן, עם ההתחברות הקיימת שלך בדפדפן.</li>
+</ul>
+
+<h2>גישה לדפים</h2>
+<p>לתוסף אין הרשאה קבועה לגלסיקס או לכל אתר אחר. קריאת הדף הפעיל נעשית בהרשאת
+<code>activeTab</code>, שנפתחת <strong>רק ברגע שאתה לוחץ על סמל התוסף</strong> ונסגרת אחר כך.
+התוסף לא רץ ברקע על דפים שלא ביקשת ממנו.</p>
+
+<h2>קריאה בלבד</h2>
+<p>התוסף לא משנה דבר באף מערכת:</p>
+<ul>
+  <li><strong>נטפרי</strong> – רק <code>POST /api/auth-vpn/search</code>, בדיוק הבקשה
+      שהאתר עצמו שולח בלחיצה על "חפש".</li>
+  <li><strong>הדרן</strong> – רק <code>GET</code> של דף המכשירים ודף הלקוח. שום טופס לא נשלח.</li>
+  <li><strong>גלסיקס</strong> – קריאת טקסט בלבד. התוסף לעולם לא כותב, לא משיב ולא משנה סטטוס.</li>
+</ul>
+<p>ההגבלה הזו נאכפת בקוד: כל בקשה שאינה אחד משלושת המסלולים האלה נדחית לפני שהיא יוצאת.</p>
+
+<h2>עוגיות והתחברות</h2>
+<p>התוסף משתמש בהתחברות הקיימת שלך בדפדפן כדי לגשת למערכות. הוא לא קורא עוגיות,
+לא שומר אותן, ולא מבקש ממך סיסמאות. אם אינך מחובר – פשוט מוצגת שגיאה.</p>
+
+<h2>קוד מרוחק</h2>
+<p>אין. כל הקוד ארוז בתוסף. התוסף לא טוען סקריפטים חיצוניים ולא מריץ קוד שהתקבל מהרשת.</p>
+
+<h2>שינויים במדיניות</h2>
+<p>עדכון מהותי יפורסם בדף הזה עם תאריך מעודכן.</p>
+
+<h2>יצירת קשר</h2>
+<p>לשאלות בנוגע לתוסף ולמדיניות הזו יש לפנות לצוות התמיכה של הדרן.</p>
+
+<footer>מסמך זה מתאר את התנהגות התוסף בגרסה 1.7.0.</footer>
+
+</div>
+</main>
+</body>
+</html>
